@@ -16,7 +16,7 @@ header {
     color: black;
     font-size: 20px;
     position: fixed;
-    left: 20%;
+    left: 15%;
     transform: translateX(-50%);
     display: grid;
     align-items: center;
@@ -43,6 +43,9 @@ header nav ul {
     position: fixed;
     top: 25%;
     left: 18%;
+    overflow-y: scroll;
+    overflow: auto;
+    font-size: 13px;
 }
 
 .horizontal-box {
@@ -91,4 +94,21 @@ button {
     width: 100%;
     cursor: pointer;
     
+}
+
+#add-packet-form {
+    display: none;
+    padding: 100px;
+    
+}
+
+#add-packet-form input {
+    opacity: 80%;
+    width: 100%;
+}
+
+#access-packet-info {
+    display: none;
+    background-color: #1a1919;
+    color: #fff;
 }
